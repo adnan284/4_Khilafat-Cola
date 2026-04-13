@@ -1,0 +1,145 @@
+/* GLOBAL RESET & FONTS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', 'Bebas Neue', sans-serif;
+}
+
+:root {
+    --primary-base: #BD1316;
+    --white: #fff;
+    --black: #000;
+    --muted-footer: #eeeeeedc;
+}
+
+/* NAVIGATION */
+.navbar {
+    background-color: var(--primary-base);
+    color: var(--white);
+}
+
+.logo-img {
+    width: 150px;
+}
+
+.navbar-nav .nav-item .nav-link:link {
+    border-bottom: 4px solid transparent !important;
+}
+
+.navbar-nav .nav-item .nav-link:hover,
+.navbar-nav .nav-item .nav-link:visited,
+.navbar-nav .nav-item .nav-link:active {
+    border-bottom: 4px solid #222 !important;
+}
+
+/* HERO SECTION */
+.hero-heading {
+    margin-bottom: 0;
+    background-color: var(--primary-base);
+    color: var(--white);
+    font-size: 4.5rem;
+}
+
+/* FEATURE/PRODUCT SECTION */
+.feature-box {
+    overflow: hidden;
+    position: relative;
+}
+
+.feature-box-1 {
+    background-image: linear-gradient(to right, #222, #b50000, #444);
+    z-index: -999;
+}
+
+.feature-box-2 {
+    background-image: linear-gradient(to right, #00633c, #518f73cc, #518f73da, #00633c);
+    z-index: -999;
+}
+
+.feature-box-3 {
+    background-image: linear-gradient(to right, #ff9946, #ffc395, #ffc3955e);
+    z-index: -999;
+}
+
+.feature-text {
+    margin-bottom: 0;
+    color: var(--primary-base);
+    font-size: 7rem;
+    text-shadow: -8px 11px 5px rgba(0, 0, 0, 0.3);
+}
+
+/* ANIMATIONS */
+.cola-img {
+    opacity: 0;
+    transform: translate(100%);
+    animation: swap-rtl 1s ease-out forwards;
+    animation-delay: 1s;
+}
+
+.cola-text-img {
+    opacity: 0;
+    transform: translate(-100%);
+    animation: swap-ltr 1s ease-out forwards;
+    animation-delay: 1s;
+}
+
+@keyframes swap-rtl {
+    100% {
+        opacity: 1;
+        transform: translate(0);
+    }
+}
+
+@keyframes swap-ltr {
+    100% {
+        opacity: 1;
+        transform: translate(0);
+    }
+}
+
+/* MEDIA & VIDEO */
+div iframe {
+    width: 100%;
+    height: 100%;
+}
+
+.yt-frame {
+    max-height: 30rem;
+}
+
+/* FOOTER */
+footer {
+    padding-top: 4.4rem;
+    background: var(--primary-base);
+    border-top-left-radius: 3.12rem;
+    border-top-right-radius: 3.12rem;
+}
+
+.footer-link {
+    color: var(--white);
+    text-decoration: none;
+    transition: color 0.6s ease;
+    cursor: pointer;
+}
+
+.footer-link:hover {
+    color: var(--black) !important;
+}
+
+.hr-line {
+    width: 100%;
+    height: 1px;
+    margin: 4rem 0 1rem;
+    background: var(--white);
+}
+
+/* CLEANUP: Custom class for the contact info in footer */
+.footer-contact-detail {
+    margin-left: 40px;
+    color: var(--muted-footer);
+    text-align: left;
+}

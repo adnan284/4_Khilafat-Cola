@@ -1,0 +1,35 @@
+@media (min-width: 992px) {
+    .navbar .collapse {
+        margin-left: 12.5rem;
+    }
+}
+
+@media (max-width: 767px) {
+    div iframe {
+        min-height: 400px;
+    }
+}
+
+@media (max-width: 650px) {
+    div iframe {
+        min-height: 300px;
+    }
+}
+
+@media (max-width: 565px) {
+    div iframe {
+        min-height: 250px;
+    }
+}
+
+@media (max-width: 475px) {
+    div iframe {
+        min-height: 200px;
+    }
+}
+
+@media (max-width: 370px) {
+    div iframe {
+        min-height: 150px;
+    }
+}
